@@ -1,0 +1,9 @@
+docs/*.docx
+docs/*.pdf
+tests/
+.github/
+AUTHOR/
+*.md
+.env
+.env.*
+!.env.example

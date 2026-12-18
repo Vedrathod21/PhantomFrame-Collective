@@ -3,347 +3,95 @@
 <head>
   <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
-  <title>PhantomFrame Collective · Live Director View</title>
-  <meta name="description" content="Volunteer phone NPU/GPU frame donation network with live parallel generation, cryptographic Merkle proofs, and real-time mobile Director View."/>
-  <meta property="og:title" content="PhantomFrame Collective · Live Director View"/>
-  <meta property="og:description" content="Generate cinematic sequences across volunteer phones in parallel and verify every frame with cryptographic proof."/>
+  <title>PhantomFrame Collective · Cloud Dynasty</title>
+  <meta name="description" content="Cloud Dynasty — Beyond Boundaries, Beyond Time. Distributed phone compute prototype with Ed25519 signed tasks, Merkle proofs, and real-time Director View."/>
+  <meta property="og:title" content="PhantomFrame Collective · Cloud Dynasty"/>
+  <meta property="og:description" content="Built on Vision, United by Purpose, Defined by Infinity. Parallel frame scheduling with cryptographic proof."/>
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600&family=Space+Grotesk:wght@400;500&display=swap" rel="stylesheet"/>
   <link rel="stylesheet" href="/styles.css"/>
 </head>
 <body>
+  <!-- Subtle Celestial Scroll Progress Indicator -->
+  <div class="celestial-progress" aria-hidden="true">
+    <div id="celestialScrollProgress" class="celestial-progress-bar"></div>
+  </div>
+
+  <!-- Transparent Midnight Glass Header -->
   <header class="topbar">
     <div class="topbar-inner">
-      <a class="brand" href="#director">PhantomFrame</a>
+      <a class="brand-link" href="#director" aria-label="Cloud Dynasty PhantomFrame home">
+        <svg class="brand-emblem" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="20" cy="20" r="17" stroke="#AAB7C8" stroke-width="1" stroke-opacity="0.55"/>
+          <path d="M20 5L33 20L20 35L7 20L20 5Z" stroke="#C8A96B" stroke-width="1.2"/>
+          <circle cx="20" cy="20" r="5" stroke="#F4F3EF" stroke-width="1.1"/>
+          <line x1="20" y1="2" x2="20" y2="38" stroke="#AAB7C8" stroke-width="0.7" stroke-opacity="0.45"/>
+        </svg>
+        <span class="brand">Cloud Dynasty</span>
+      </a>
       <nav class="topnav" aria-label="Primary navigation">
-        <a href="#director">Director</a>
-        <a href="#mesh">Network</a>
-        <a href="#proof">Proof</a>
-        <a href="#phones">Phones</a>
+        <a href="#identity">Identity</a>
+        <a href="#mesh">Empire</a>
+        <a href="#frames">Creation</a>
+        <a href="#platform">Vision</a>
+        <a href="#proof">Legacy</a>
       </nav>
       <button id="topRunBtn" class="btn btn-primary" type="button">Run Sequence</button>
     </div>
   </header>
 
-  <main class="container">
-    <!-- Hero & Live Sequence Stage -->
-    <section id="director" class="hero-section">
-      <div class="hero-copy">
-        <div>
-          <p class="hero-kicker">
-            <span>Cloud Dynasty</span>
-            <span aria-hidden="true">·</span>
-            <span>Open Source</span>
-            <span aria-hidden="true">·</span>
-            <span>Zero Cloud Bill</span>
-            <span aria-hidden="true">·</span>
-            <span>Privacy First</span>
-          </p>
-          <h1 class="hero-title">Parallel frames from idle phones, verified by proof.</h1>
-          <p class="hero-lead">
-            Contributors share idle phone NPU and GPU capacity for frame donation.
-            Sequences render across regions simultaneously, reassemble with SHA-256
-            and Merkle proofs, and stream live to your mobile or desktop Director View.
-          </p>
-        </div>
-
-        <form id="runForm" class="composer">
+  <main>
+    <!-- PILLAR 01 · THE ENTRANCE -->
+    <div class="container">
+      <section id="director" class="hero-section">
+        <div class="hero-copy">
           <div>
-            <label class="field-label" for="promptInput">Sequence prompt</label>
-            <textarea
-              id="promptInput"
-              class="textarea"
-              maxlength="220"
-              placeholder="Describe a cinematic sequence..."
-            >Cinematic aerial shot of a neon-lit vertical city at dusk, volumetric fog, ultra detailed</textarea>
-            <div class="preset-row" aria-label="Prompt presets">
-              <button class="preset-btn" type="button" data-prompt="Cinematic aerial shot of a neon-lit vertical city at dusk, volumetric fog, ultra detailed">Vertical city dusk</button>
-              <button class="preset-btn" type="button" data-prompt="Orbital sunrise over icy ocean ridges, subtle aurora bands, anamorphic lens">Orbital sunrise</button>
-              <button class="preset-btn" type="button" data-prompt="Monsoon twilight across elevated stone courtyards, warm lantern reflections">Monsoon courtyard</button>
-            </div>
+            <p class="hero-kicker">
+              <span>01 · The Entrance</span>
+              <span aria-hidden="true">·</span>
+              <span>PhantomFrame Collective</span>
+            </p>
+            <h1 class="hero-title">Parallel frames, <em>defined by proof.</em></h1>
+            <p class="hero-lead">
+              Beyond boundaries, beyond time. Contributors share device compute through
+              health-gated scheduling while every frame returns with Ed25519 signatures,
+              Merkle inclusion paths, and live mobile director visibility.
+            </p>
           </div>
 
-          <div class="composer-controls">
+          <form id="runForm" class="composer">
             <div>
-              <span class="field-label">Frames</span>
-              <div id="frameCountGroup" class="segmented" role="group" aria-label="Frame count">
-                <button type="button" class="seg-btn" data-frames="8">8</button>
-                <button type="button" class="seg-btn" data-frames="12">12</button>
-                <button type="button" class="seg-btn active" data-frames="16">16</button>
-                <button type="button" class="seg-btn" data-frames="24">24</button>
+              <label class="field-label" for="promptInput">Sequence prompt</label>
+              <textarea
+                id="promptInput"
+                class="textarea"
+                maxlength="220"
+                placeholder="Describe a cinematic sequence..."
+              >Cinematic aerial shot of a neon-lit vertical city at dusk, volumetric fog, ultra detailed</textarea>
+              <div class="preset-row" aria-label="Prompt presets">
+                <button class="preset-btn" type="button" data-prompt="Cinematic aerial shot of a neon-lit vertical city at dusk, volumetric fog, ultra detailed">Vertical city dusk</button>
+                <button class="preset-btn" type="button" data-prompt="Orbital sunrise over icy ocean ridges, subtle aurora bands, anamorphic lens">Orbital sunrise</button>
+                <button class="preset-btn" type="button" data-prompt="Monsoon twilight across elevated stone courtyards, warm lantern reflections">Monsoon courtyard</button>
               </div>
             </div>
-            <button id="composerRunBtn" class="btn btn-primary" type="submit">Run Sequence</button>
-          </div>
-          <p id="runMessage" class="form-msg" aria-live="polite"></p>
-        </form>
-      </div>
 
-      <div class="stage-card">
-        <div class="stage-head">
-          <div class="live-indicator" aria-live="polite">
-            <span id="liveDot" class="live-dot"></span>
-            <span id="liveStatusText">Connecting stream</span>
-          </div>
-          <div class="segmented" role="group" aria-label="Preview mode">
-            <button id="modeCanvasBtn" type="button" class="seg-btn active">Sequence View</button>
-            <button id="modeRefBtn" type="button" class="seg-btn">Node Cards</button>
-          </div>
-        </div>
-
-        <div class="stage-viewport">
-          <canvas id="frameCanvas" class="stage-canvas" width="960" height="540" aria-label="Live cinematic frame preview"></canvas>
-          <img id="refImg" class="stage-img" src="/demo/frames/frame_0000.png" alt="Reference frame preview" referrerpolicy="no-referrer" hidden/>
-          <div class="stage-scrim">
-            <div>
-              <div id="stageCaption" class="stage-caption">Frame 00</div>
-              <div id="stageSub" class="stage-sub">Waiting for sequence…</div>
-            </div>
-            <div id="stageCounter" class="stage-sub">00 / 16</div>
-          </div>
-        </div>
-
-        <div class="stage-controls">
-          <div style="display:flex;gap:8px;align-items:center;">
-            <button id="prevFrameBtn" class="btn btn-sm" type="button" aria-label="Previous frame">Prev</button>
-            <button id="playToggleBtn" class="btn btn-sm" type="button">Play</button>
-            <button id="nextFrameBtn" class="btn btn-sm" type="button" aria-label="Next frame">Next</button>
-          </div>
-          <div class="scrubber-wrap">
-            <input id="frameScrubber" class="range" type="range" min="0" max="15" value="0" aria-label="Scrub sequence frame"/>
-          </div>
-          <div class="segmented" role="group" aria-label="Playback speed">
-            <button type="button" class="seg-btn" data-fps="4">4 fps</button>
-            <button type="button" class="seg-btn active" data-fps="8">8 fps</button>
-            <button type="button" class="seg-btn" data-fps="12">12 fps</button>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Full-Width Metrics Strip -->
-    <section class="metrics-strip" aria-label="Sequence summary">
-      <div class="metric-item">
-        <div class="metric-label">Status</div>
-        <div id="mStatus" class="metric-value gold">—</div>
-      </div>
-      <div class="metric-item">
-        <div class="metric-label">Progress</div>
-        <div id="mProgress" class="metric-value">0%</div>
-      </div>
-      <div class="metric-item">
-        <div class="metric-label">Phones Online</div>
-        <div id="mNodes" class="metric-value">0 / 0</div>
-      </div>
-      <div class="metric-item">
-        <div class="metric-label">Elapsed</div>
-        <div id="mElapsed" class="metric-value">0.00s</div>
-      </div>
-      <div class="metric-item">
-        <div class="metric-label">Cloud Compute Bill</div>
-        <div class="metric-value gold">$0.00</div>
-      </div>
-      <div class="metric-item">
-        <div class="metric-label">Merkle Root</div>
-        <div id="mMerkle" class="metric-value" title="Sequence Merkle root">—</div>
-      </div>
-    </section>
-    <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progressBar">
-      <div id="progressFill" class="progress-fill" style="transform: scaleX(0);"></div>
-    </div>
-
-    <!-- Global Mesh Map + Real-Time Event Log -->
-    <section id="mesh" class="section">
-      <div class="section-head">
-        <div>
-          <h2 class="section-title">Global phone mesh</h2>
-          <p class="section-desc">Watch which regional phones receive, retry, and complete each frame in real time.</p>
-        </div>
-        <div class="live-indicator" id="seqIdLabel">Sequence —</div>
-      </div>
-
-      <div class="mesh-grid">
-        <div class="panel">
-          <div class="panel-head">
-            <span class="panel-title">Active regions</span>
-            <span id="meshLegend" class="section-desc" style="margin:0;">Gold completed · Blue generating · Gray idle</span>
-          </div>
-          <svg id="meshSvg" class="mesh-svg" viewBox="0 0 800 380" role="img" aria-label="Global volunteer phone regions map">
-            <!-- Subtle latitude / longitude grid -->
-            <g stroke="#141e2e" stroke-width="1">
-              <line x1="0" y1="95" x2="800" y2="95"/>
-              <line x1="0" y1="190" x2="800" y2="190"/>
-              <line x1="0" y1="285" x2="800" y2="285"/>
-              <line x1="160" y1="0" x2="160" y2="380"/>
-              <line x1="320" y1="0" x2="320" y2="380"/>
-              <line x1="480" y1="0" x2="480" y2="380"/>
-              <line x1="640" y1="0" x2="640" y2="380"/>
-            </g>
-            <!-- Simplified abstract continent silhouettes -->
-            <g fill="#0c1525" stroke="#1d2b40" stroke-width="1">
-              <path d="M85,95 L145,70 L215,78 L255,112 L240,145 L195,165 L175,190 L145,180 L118,150 L92,130 Z"/>
-              <path d="M198,202 L242,208 L268,245 L252,302 L222,332 L202,295 L192,248 Z"/>
-              <path d="M365,86 L432,74 L468,94 L462,132 L422,146 L378,136 L360,112 Z"/>
-              <path d="M372,152 L442,150 L476,188 L466,256 L435,296 L402,282 L386,232 L364,195 Z"/>
-              <path d="M468,86 L585,78 L672,96 L695,138 L660,178 L612,188 L565,204 L528,176 L482,162 L464,126 Z"/>
-              <path d="M624,236 L688,236 L712,272 L690,304 L636,296 L612,268 Z"/>
-            </g>
-            <g id="meshArcs"></g>
-            <g id="meshNodes"></g>
-          </svg>
-        </div>
-
-        <div class="panel">
-          <div class="panel-head">
-            <span class="panel-title">Live coordinator events</span>
-            <div id="logFilterGroup" class="segmented" role="group" aria-label="Filter live log">
-              <button type="button" class="seg-btn active" data-log-filter="all">All</button>
-              <button type="button" class="seg-btn" data-log-filter="completed">Done</button>
-              <button type="button" class="seg-btn" data-log-filter="retries">Retries</button>
-            </div>
-          </div>
-          <ul id="logList" class="log-list" aria-live="polite">
-            <li class="empty-state">Waiting for sequence events…</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- Filmstrip & Frame Ownership Table -->
-    <section id="frames" class="section">
-      <div class="section-head">
-        <div>
-          <h2 class="section-title">Frame ownership map</h2>
-          <p class="section-desc">Select any frame to preview it above and inspect its SHA-256 and Merkle proof below.</p>
-        </div>
-      </div>
-
-      <div id="filmstrip" class="filmstrip" aria-label="Sequence filmstrip"></div>
-
-      <div class="panel">
-        <div class="table-toolbar">
-          <div id="frameFilterGroup" class="segmented" role="group" aria-label="Filter frames">
-            <button type="button" class="seg-btn active" data-frame-filter="all">All</button>
-            <button type="button" class="seg-btn" data-frame-filter="completed">Completed</button>
-            <button type="button" class="seg-btn" data-frame-filter="assigned">Generating</button>
-            <button type="button" class="seg-btn" data-frame-filter="retried">Retried</button>
-          </div>
-          <input id="frameSearch" class="input search-input" type="search" placeholder="Filter by phone or region…" aria-label="Filter frames by phone or region"/>
-        </div>
-
-        <div class="table-wrap">
-          <table>
-            <thead>
-              <tr>
-                <th>Frame</th>
-                <th>Status</th>
-                <th>Phone</th>
-                <th>Region</th>
-                <th class="num">Attempts</th>
-                <th class="num">Latency</th>
-                <th>Content Hash</th>
-                <th></th>
-              </tr>
-            </thead>
-            <tbody id="frameTableBody"></tbody>
-          </table>
-        </div>
-      </div>
-    </section>
-
-    <!-- Cryptographic Proof Inspector -->
-    <section id="proof" class="section">
-      <div class="section-head">
-        <div>
-          <h2 class="section-title">Cryptographic proof inspector</h2>
-          <p class="section-desc">Offline-verifiable SHA-256 frame attestation and binary Merkle inclusion path.</p>
-        </div>
-        <div id="proofSelectedLabel" class="live-indicator">Frame 00</div>
-      </div>
-
-      <div class="proof-grid">
-        <div class="panel">
-          <div class="panel-head">
-            <span class="panel-title">Frame attestation</span>
-          </div>
-          <dl id="proofDetails" class="kv-list">
-            <dt class="kv-key">Status</dt>
-            <dd class="kv-val">Select a completed frame to inspect its proof.</dd>
-          </dl>
-
-          <div class="proof-actions">
-            <button id="verifySeqBtn" class="btn btn-primary" type="button">Verify Sequence</button>
-            <button id="tamperTestBtn" class="btn btn-danger" type="button">Test Tamper</button>
-            <a class="btn" href="/api/proof" download="sequence_proof.json">Download proof.json</a>
-          </div>
-          <div id="verifyBanner" class="verify-banner" aria-live="polite">
-            Click Verify Sequence to check every frame hash, signature, Merkle root, and assembled hash.
-          </div>
-        </div>
-
-        <div class="panel">
-          <div class="panel-head">
-            <span class="panel-title">Merkle inclusion path</span>
-            <span id="merklePathStatus" class="mono state-text completed">—</span>
-          </div>
-          <div id="merkleSteps" class="merkle-steps">
-            <div class="empty-state">Proof path appears after a sequence finishes assembling.</div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Phones & Donate Device -->
-    <section id="phones" class="section">
-      <div class="section-head">
-        <div>
-          <h2 class="section-title">Volunteer phone pool</h2>
-          <p class="section-desc">Toggle devices online or offline, or donate your own phone to join the next sequence run.</p>
-        </div>
-      </div>
-
-      <div class="phones-grid">
-        <div class="panel">
-          <div class="panel-head">
-            <span class="panel-title">Registered devices</span>
-            <span id="nodeCountMeta" class="section-desc" style="margin:0;">0 devices</span>
-          </div>
-          <div class="table-wrap">
-            <table>
-              <thead>
-                <tr>
-                  <th>Device</th>
-                  <th>Region</th>
-                  <th>Hardware</th>
-                  <th class="num">Frames</th>
-                  <th class="num">Reliability</th>
-                  <th>State</th>
-                  <th></th>
-                </tr>
-              </thead>
-              <tbody id="nodesTableBody"></tbody>
-            </table>
-          </div>
-        </div>
-
-        <div id="donate" class="panel">
-          <div class="panel-head">
-            <span class="panel-title">Donate your device</span>
-            <button id="detectDeviceBtn" class="btn btn-sm" type="button">Detect mine</button>
-          </div>
-          <form id="donateForm" class="form-grid">
-            <div>
-              <label class="field-label" for="nodeName">Device name</label>
-              <input id="nodeName" class="input" type="text" maxlength="40" placeholder="e.g. Pixel 9 · Mumbai" required/>
-            </div>
-            <div class="form-row-2">
+            <div class="composer-row-3">
               <div>
-                <label class="field-label" for="nodeRegion">Region</label>
-                <select id="nodeRegion" class="select">
+                <label class="field-label" for="strategySelect">Scheduler strategy</label>
+                <select id="strategySelect" class="select">
+                  <option value="balanced">Balanced</option>
+                  <option value="latency">Lowest RTT</option>
+                  <option value="reliability">Top reliability</option>
+                  <option value="region">Region affinity</option>
+                </select>
+              </div>
+              <div>
+                <label class="field-label" for="regionPrefSelect">Preferred region</label>
+                <select id="regionPrefSelect" class="select">
+                  <option value="">Any region</option>
                   <option value="asia-south">asia-south</option>
                   <option value="asia-east">asia-east</option>
-                  <option value="ap-southeast">ap-southeast</option>
                   <option value="eu-central">eu-central</option>
                   <option value="eu-west">eu-west</option>
                   <option value="us-west">us-west</option>
@@ -353,30 +101,425 @@
                 </select>
               </div>
               <div>
-                <label class="field-label" for="nodeCap">NPU / GPU capability</label>
-                <input id="nodeCap" class="input" type="text" maxlength="60" value="npu:webgpu|gpu:mobile"/>
+                <label class="field-label" for="seedInput">Deterministic seed</label>
+                <input id="seedInput" class="input mono" type="number" min="0" max="999999" value="4200"/>
               </div>
             </div>
-            <div>
-              <label class="field-label" for="nodeRel">Reliability target (<span id="nodeRelVal" class="mono">96%</span>)</label>
-              <div class="range-row">
-                <input id="nodeRel" class="range" type="range" min="60" max="100" value="96"/>
+
+            <div class="composer-controls">
+              <div>
+                <span class="field-label">Frames</span>
+                <div id="frameCountGroup" class="segmented" role="group" aria-label="Frame count">
+                  <button type="button" class="seg-btn" data-frames="8">8</button>
+                  <button type="button" class="seg-btn" data-frames="12">12</button>
+                  <button type="button" class="seg-btn active" data-frames="16">16</button>
+                  <button type="button" class="seg-btn" data-frames="24">24</button>
+                </div>
+              </div>
+              <div style="display:flex;gap:8px;align-items:center;">
+                <button id="cancelRunBtn" class="btn btn-danger" type="button" hidden>Cancel</button>
+                <button id="composerRunBtn" class="btn btn-primary" type="submit">Run Sequence</button>
               </div>
             </div>
-            <button id="donateSubmitBtn" class="btn btn-primary" type="submit">Join Compute Pool</button>
-            <p id="donateMessage" class="form-msg" aria-live="polite"></p>
+            <p id="runMessage" class="form-msg" aria-live="polite"></p>
           </form>
+        </div>
+
+        <div class="stage-card">
+          <div class="stage-head">
+            <div class="live-indicator" aria-live="polite">
+              <span id="liveDot" class="live-dot"></span>
+              <span id="liveStatusText">Connecting stream</span>
+            </div>
+            <div class="segmented" role="group" aria-label="Preview mode">
+              <button id="modeCanvasBtn" type="button" class="seg-btn active">Sequence View</button>
+              <button id="modeRefBtn" type="button" class="seg-btn">Node Cards</button>
+            </div>
+          </div>
+
+          <div class="stage-viewport">
+            <canvas id="frameCanvas" class="stage-canvas" width="960" height="540" aria-label="Live cinematic frame preview"></canvas>
+            <img id="refImg" class="stage-img" src="/demo/frames/frame_0000.png" alt="Reference frame preview" referrerpolicy="no-referrer" hidden/>
+            <div class="stage-scrim">
+              <div>
+                <div id="stageCaption" class="stage-caption">Frame 00</div>
+                <div id="stageSub" class="stage-sub">Waiting for sequence…</div>
+              </div>
+              <div id="stageCounter" class="stage-sub">00 / 16</div>
+            </div>
+          </div>
+
+          <div class="stage-controls">
+            <div style="display:flex;gap:8px;align-items:center;">
+              <button id="prevFrameBtn" class="btn btn-sm" type="button" aria-label="Previous frame">Prev</button>
+              <button id="playToggleBtn" class="btn btn-sm" type="button">Play</button>
+              <button id="nextFrameBtn" class="btn btn-sm" type="button" aria-label="Next frame">Next</button>
+            </div>
+            <div class="scrubber-wrap">
+              <input id="frameScrubber" class="range" type="range" min="0" max="15" value="0" aria-label="Scrub sequence frame"/>
+            </div>
+            <div class="segmented" role="group" aria-label="Playback speed">
+              <button type="button" class="seg-btn" data-fps="4">4 fps</button>
+              <button type="button" class="seg-btn active" data-fps="8">8 fps</button>
+              <button type="button" class="seg-btn" data-fps="12">12 fps</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PILLAR 02 · THE IDENTITY -->
+      <section id="identity" class="manifesto-band">
+        <p class="pf-manifesto">02 · The Identity · Founding Philosophy</p>
+        <p class="manifesto-quote">We were never made to fit the sky.</p>
+        <p class="manifesto-sub">We were made to redefine infinity.</p>
+
+        <div class="metrics-strip" aria-label="Sequence summary">
+          <div class="metric-item">
+            <div class="metric-label">Status</div>
+            <div id="mStatus" class="metric-value gold">—</div>
+          </div>
+          <div class="metric-item">
+            <div class="metric-label">Progress</div>
+            <div id="mProgress" class="metric-value">0%</div>
+          </div>
+          <div class="metric-item">
+            <div class="metric-label">Phones Online</div>
+            <div id="mNodes" class="metric-value">0 / 0</div>
+          </div>
+          <div class="metric-item">
+            <div class="metric-label">Elapsed</div>
+            <div id="mElapsed" class="metric-value">0.00s</div>
+          </div>
+          <div class="metric-item">
+            <div class="metric-label">Replay Guard</div>
+            <div id="mReplay" class="metric-value">0</div>
+          </div>
+          <div class="metric-item">
+            <div class="metric-label">Merkle Root</div>
+            <div id="mMerkle" class="metric-value" title="Sequence Merkle root">—</div>
+          </div>
+        </div>
+        <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progressBar">
+          <div id="progressFill" class="progress-fill" style="transform: scaleX(0);"></div>
+        </div>
+      </section>
+
+      <!-- PILLAR 03 · THE EMPIRE -->
+      <section id="mesh" class="pillar-section">
+        <div class="pillar-head">
+          <div class="pillar-title-group">
+            <span class="pillar-num">03</span>
+            <div>
+              <p class="pillar-kicker">The Empire · The Ecosystem</p>
+              <h2 class="section-title">Global phone <em>mesh.</em></h2>
+              <p class="section-desc">Live regional assignment, retries, and health-gated dispatch across the interconnected node ecosystem.</p>
+            </div>
+          </div>
+          <div class="live-indicator" id="seqIdLabel">Sequence —</div>
+        </div>
+
+        <div class="mesh-grid">
+          <div class="panel">
+            <div class="panel-head">
+              <span class="panel-title">Active regions (simulated topology)</span>
+              <span id="meshLegend" class="section-desc" style="margin:0;">Gold completed · Blue generating · Gray idle</span>
+            </div>
+            <svg id="meshSvg" class="mesh-svg" viewBox="0 0 800 380" role="img" aria-label="Global volunteer phone regions map">
+              <g stroke="#141e2e" stroke-width="1">
+                <line x1="0" y1="95" x2="800" y2="95"/>
+                <line x1="0" y1="190" x2="800" y2="190"/>
+                <line x1="0" y1="285" x2="800" y2="285"/>
+                <line x1="160" y1="0" x2="160" y2="380"/>
+                <line x1="320" y1="0" x2="320" y2="380"/>
+                <line x1="480" y1="0" x2="480" y2="380"/>
+                <line x1="640" y1="0" x2="640" y2="380"/>
+              </g>
+              <g fill="#0c1525" stroke="#1d2b40" stroke-width="1">
+                <path d="M85,95 L145,70 L215,78 L255,112 L240,145 L195,165 L175,190 L145,180 L118,150 L92,130 Z"/>
+                <path d="M198,202 L242,208 L268,245 L252,302 L222,332 L202,295 L192,248 Z"/>
+                <path d="M365,86 L432,74 L468,94 L462,132 L422,146 L378,136 L360,112 Z"/>
+                <path d="M372,152 L442,150 L476,188 L466,256 L435,296 L402,282 L386,232 L364,195 Z"/>
+                <path d="M468,86 L585,78 L672,96 L695,138 L660,178 L612,188 L565,204 L528,176 L482,162 L464,126 Z"/>
+                <path d="M624,236 L688,236 L712,272 L690,304 L636,296 L612,268 Z"/>
+              </g>
+              <g id="meshArcs"></g>
+              <g id="meshNodes"></g>
+            </svg>
+          </div>
+
+          <div class="panel">
+            <div class="panel-head">
+              <span class="panel-title">Live coordinator events</span>
+              <div id="logFilterGroup" class="segmented" role="group" aria-label="Filter live log">
+                <button type="button" class="seg-btn active" data-log-filter="all">All</button>
+                <button type="button" class="seg-btn" data-log-filter="completed">Done</button>
+                <button type="button" class="seg-btn" data-log-filter="retries">Retries</button>
+              </div>
+            </div>
+            <ul id="logList" class="log-list" aria-live="polite">
+              <li class="empty-state">Waiting for sequence events…</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- PILLAR 04 · THE CREATION -->
+      <section id="frames" class="pillar-section" style="border-bottom:none;">
+        <div class="pillar-head">
+          <div class="pillar-title-group">
+            <span class="pillar-num">04</span>
+            <div>
+              <p class="pillar-kicker">The Creation · Ideas Into Reality</p>
+              <h2 class="section-title">Frame ownership <em>map.</em></h2>
+              <p class="section-desc">Inspect scheduler score, assignment reason, retry count, and cryptographic hash across every generated frame.</p>
+            </div>
+          </div>
+        </div>
+
+        <div id="filmstrip" class="filmstrip" aria-label="Sequence filmstrip"></div>
+
+        <div class="panel">
+          <div class="table-toolbar">
+            <div id="frameFilterGroup" class="segmented" role="group" aria-label="Filter frames">
+              <button type="button" class="seg-btn active" data-frame-filter="all">All</button>
+              <button type="button" class="seg-btn" data-frame-filter="completed">Completed</button>
+              <button type="button" class="seg-btn" data-frame-filter="assigned">Generating</button>
+              <button type="button" class="seg-btn" data-frame-filter="retried">Retried</button>
+            </div>
+            <input id="frameSearch" class="input search-input" type="search" placeholder="Filter by phone or region…" aria-label="Filter frames by phone or region"/>
+          </div>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Frame</th>
+                  <th>Status</th>
+                  <th>Phone</th>
+                  <th>Region</th>
+                  <th class="num">Score</th>
+                  <th class="num">Tries</th>
+                  <th class="num">Latency</th>
+                  <th>Content Hash</th>
+                  <th></th>
+                </tr>
+              </thead>
+              <tbody id="frameTableBody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="panel" style="margin-top:24px;">
+          <div class="panel-head">
+            <span class="panel-title">Job execution history</span>
+            <span id="historyCount" class="section-desc" style="margin:0;">0 runs</span>
+          </div>
+          <div id="jobHistoryList" class="history-list">
+            <div class="empty-state">Run sequences to compare strategies, retries, and elapsed time.</div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- PILLAR 05 · THE VISION — THE LIGHT REALM -->
+    <section id="platform" class="light-realm">
+      <div class="container">
+        <div class="light-realm-intro">
+          <p class="pillar-kicker">A Different Dimension · 05 · The Vision</p>
+          <p class="light-realm-quote">Not everything extraordinary lives in darkness. <em>Some things are born in light.</em></p>
+          <p class="section-desc">
+            A transparent architectural space dedicated to clarity, honesty, and digital sovereignty —
+            separating implemented protocols from simulated hardware and future compute runtimes.
+          </p>
+          <a class="light-realm-cta" href="#proof">Discover the verification layer ↗</a>
+        </div>
+
+        <div class="light-realm-panel">
+          <div class="tab-bar" role="tablist" aria-label="Platform architecture tabs">
+            <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-tab="subsystems">Capability Matrix</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="models">Models &amp; HAL</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="p2p">P2P Transport</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="audit">Audit Log</button>
+          </div>
+          <div id="platformTabContent"></div>
         </div>
       </div>
     </section>
+
+    <div class="container">
+      <!-- PILLAR 06 · THE LEGACY -->
+      <section id="proof" class="pillar-section">
+        <div class="pillar-head">
+          <div class="pillar-title-group">
+            <span class="pillar-num">06</span>
+            <div>
+              <p class="pillar-kicker">The Legacy · Stories That Remain</p>
+              <h2 class="section-title">Trust and <em>verification center.</em></h2>
+              <p class="section-desc">Real Ed25519 asymmetric signatures, signed coordinator task assignments, replay checks, and Merkle inclusion paths.</p>
+            </div>
+          </div>
+          <div id="proofSelectedLabel" class="live-indicator">Frame 00</div>
+        </div>
+
+        <div class="proof-grid">
+          <div class="panel">
+            <div class="panel-head">
+              <span class="panel-title">Frame attestation (v2 schema)</span>
+            </div>
+            <dl id="proofDetails" class="kv-list">
+              <dt class="kv-key">Status</dt>
+              <dd class="kv-val">Select a completed frame to inspect its proof.</dd>
+            </dl>
+
+            <div class="proof-actions">
+              <button id="verifySeqBtn" class="btn btn-primary" type="button">Verify Sequence</button>
+              <button id="tamperTestBtn" class="btn btn-danger" type="button">Test Tamper</button>
+              <a class="btn" href="/api/proof" download="sequence_proof.json">Download proof.json</a>
+            </div>
+            <div id="verifyBanner" class="verify-banner" aria-live="polite">
+              Click Verify Sequence to check every frame hash, Ed25519 signature, nonce uniqueness, Merkle root, and assembled hash.
+            </div>
+          </div>
+
+          <div class="panel">
+            <div class="panel-head">
+              <span class="panel-title">Merkle inclusion path</span>
+              <span id="merklePathStatus" class="mono state-text completed">—</span>
+            </div>
+            <div id="merkleSteps" class="merkle-steps">
+              <div class="empty-state">Proof path appears after a sequence finishes assembling.</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PILLAR 07 · THE CONNECTION -->
+      <section id="phones" class="pillar-section" style="border-bottom:none;">
+        <div class="pillar-head">
+          <div class="pillar-title-group">
+            <span class="pillar-num">07</span>
+            <div>
+              <p class="pillar-kicker">The Connection · Enter the Dynasty</p>
+              <h2 class="section-title">Volunteer phone <em>pool.</em></h2>
+              <p class="section-desc">Tune simulated battery or thermal state on any device to observe health gating live, or register your own device.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="phones-grid">
+          <div class="panel">
+            <div class="panel-head">
+              <span class="panel-title">Registered devices</span>
+              <span id="nodeCountMeta" class="section-desc" style="margin:0;">0 devices</span>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Device</th>
+                    <th>Region</th>
+                    <th class="num">Bat</th>
+                    <th class="num">Temp</th>
+                    <th class="num">RTT</th>
+                    <th class="num">Score</th>
+                    <th>Health</th>
+                    <th></th>
+                  </tr>
+                </thead>
+                <tbody id="nodesTableBody"></tbody>
+              </table>
+            </div>
+
+            <div id="nodeDetailPanel" class="node-detail-bar" hidden>
+              <div class="node-detail-head">
+                <div>
+                  <strong id="ndName" style="color:var(--cd-ivory);">—</strong>
+                  <div id="ndMeta" class="mono" style="color:var(--cd-muted);font-size:0.75rem;">—</div>
+                </div>
+                <button id="ndCloseBtn" class="btn btn-ghost btn-sm" type="button">Close</button>
+              </div>
+              <div class="node-sliders">
+                <div>
+                  <label class="field-label" for="ndBattery">Simulated battery (<span id="ndBatteryVal" class="mono">80%</span>)</label>
+                  <input id="ndBattery" class="range" type="range" min="5" max="100" value="80"/>
+                </div>
+                <div>
+                  <label class="field-label" for="ndTemp">Simulated temperature (<span id="ndTempVal" class="mono">34°C</span>)</label>
+                  <input id="ndTemp" class="range" type="range" min="22" max="56" value="34"/>
+                </div>
+              </div>
+              <div id="ndHistory" class="section-desc" style="margin:0;"></div>
+            </div>
+          </div>
+
+          <div id="donate" class="panel">
+            <div class="panel-head">
+              <span class="panel-title">Donate your device</span>
+              <button id="detectDeviceBtn" class="btn btn-sm" type="button">Detect mine</button>
+            </div>
+            <form id="donateForm" class="form-grid">
+              <div>
+                <label class="field-label" for="nodeName">Device name</label>
+                <input id="nodeName" class="input" type="text" maxlength="40" placeholder="e.g. Pixel 9 · Mumbai" required/>
+              </div>
+              <div class="form-row-2">
+                <div>
+                  <label class="field-label" for="nodeRegion">Region</label>
+                  <select id="nodeRegion" class="select">
+                    <option value="asia-south">asia-south</option>
+                    <option value="asia-east">asia-east</option>
+                    <option value="ap-southeast">ap-southeast</option>
+                    <option value="eu-central">eu-central</option>
+                    <option value="eu-west">eu-west</option>
+                    <option value="us-west">us-west</option>
+                    <option value="us-central">us-central</option>
+                    <option value="us-east">us-east</option>
+                    <option value="latam">latam</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="field-label" for="nodeCap">NPU / GPU capability</label>
+                  <input id="nodeCap" class="input" type="text" maxlength="60" value="npu:webgpu|gpu:mobile"/>
+                </div>
+              </div>
+              <div class="form-row-2">
+                <div>
+                  <label class="field-label" for="nodeRam">Free RAM (MB)</label>
+                  <input id="nodeRam" class="input mono" type="number" min="256" max="32768" step="256" value="4096"/>
+                </div>
+                <div>
+                  <label class="field-label" for="nodeRel">Reliability (<span id="nodeRelVal" class="mono">96%</span>)</label>
+                  <input id="nodeRel" class="range" type="range" min="60" max="100" value="96" style="margin-top:10px;"/>
+                </div>
+              </div>
+              <button id="donateSubmitBtn" class="btn btn-primary" type="submit">Join Compute Pool</button>
+              <p id="donateMessage" class="form-msg" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </div>
   </main>
 
+  <!-- Monumental Dynasty Wordmark Footer -->
   <footer class="footer">
-    <span>PhantomFrame Collective · Cloud Dynasty · Open Source · Zero Cloud Bill</span>
-    <div class="footer-links">
-      <a href="/api/proof">proof.json</a>
-      <a href="/api/log">live_log.json</a>
-      <a href="/api/nodes">nodes.json</a>
+    <div class="footer-inner">
+      <svg class="footer-emblem" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <circle cx="20" cy="20" r="17" stroke="#AAB7C8" stroke-width="1" stroke-opacity="0.5"/>
+        <path d="M20 5L33 20L20 35L7 20L20 5Z" stroke="#C8A96B" stroke-width="1.2"/>
+        <circle cx="20" cy="20" r="5" stroke="#F4F3EF" stroke-width="1"/>
+        <line x1="20" y1="2" x2="20" y2="38" stroke="#AAB7C8" stroke-width="0.7" stroke-opacity="0.4"/>
+      </svg>
+      <div class="footer-wordmark">Cloud Dynasty</div>
+      <p class="footer-tagline">Beyond Boundaries. Beyond Time.</p>
+      <p class="footer-signature">Built on Vision · United by Purpose · Defined by Infinity</p>
+      <div class="footer-links">
+        <a href="/api/system/status">system/status</a>
+        <a href="/api/proof">proof.json</a>
+        <a href="/api/audit">audit.json</a>
+        <a href="/api/models">models.json</a>
+        <a href="/branding/cloud_dynasty_tokens.css">design-tokens.css</a>
+      </div>
     </div>
   </footer>
 

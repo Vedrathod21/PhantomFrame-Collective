@@ -7,10 +7,13 @@
   "scripts": {
     "dev": "node server.js",
     "start": "node server.js",
-    "build": "node --check server.js src/cryptoProof.js src/node.js src/coordinator.js src/demoRun.js public/app.js",
-    "lint": "node --check server.js src/cryptoProof.js src/node.js src/coordinator.js src/demoRun.js public/app.js tests/test_crypto_and_coord.js",
+    "build": "node --check server.js src/cryptoProof.js src/node.js src/coordinator.js src/demoRun.js src/security.js src/auditLog.js src/computeEngine.js src/modelRegistry.js src/p2pLayer.js public/app.js",
+    "lint": "node --check server.js src/cryptoProof.js src/node.js src/coordinator.js src/demoRun.js src/security.js src/auditLog.js src/computeEngine.js src/modelRegistry.js src/p2pLayer.js public/app.js tests/test_crypto_and_coord.js",
     "test": "node --test tests/test_crypto_and_coord.js",
     "demo": "node src/demoRun.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
   },
   "dependencies": {
     "express": "^5.1.0"
