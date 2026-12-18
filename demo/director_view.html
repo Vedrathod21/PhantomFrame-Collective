@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<title>PhantomFrame · Director View · Cloud Dynasty</title>
+<style>
+  :root {
+    --cd-black: #030509;
+    --cd-midnight: #080F1D;
+    --cd-surface: #101827;
+    --cd-ivory: #F4F3EF;
+    --cd-muted: #929CAB;
+    --cd-silver: #D9E0E8;
+    --cd-platinum: #AAB7C8;
+    --cd-gold: #C8A96B;
+    --cd-blue: #315D91;
+    --cd-violet: #6550A0;
+    --cd-border: #252F3D;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--cd-black);
+    color: var(--cd-ivory);
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    line-height: 1.5;
+    padding: 40px 24px;
+  }
+  .container { max-width: 1100px; margin: 0 auto; }
+  h1 {
+    font-size: 2.4rem;
+    font-weight: 400;
+    letter-spacing: 0.04em;
+    color: var(--cd-gold);
+    margin-bottom: 4px;
+  }
+  .tagline { color: var(--cd-muted); font-size: 0.95rem; margin-bottom: 32px; }
+  .card {
+    background: var(--cd-midnight);
+    border: 1px solid var(--cd-border);
+    border-radius: 14px;
+    padding: 24px;
+    margin-bottom: 24px;
+  }
+  .meta { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 16px; }
+  .meta div span { display: block; font-size: 0.75rem; color: var(--cd-muted); text-transform: uppercase; letter-spacing: 0.08em; }
+  .meta div strong { font-size: 1.15rem; color: var(--cd-silver); }
+  table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+  th { text-align: left; color: var(--cd-platinum); padding: 10px 8px; border-bottom: 1px solid var(--cd-border); font-weight: 500; }
+  td { padding: 10px 8px; border-bottom: 1px solid #151c28; vertical-align: middle; }
+  .progress-bar {
+    height: 6px; background: var(--cd-surface); border-radius: 3px; overflow: hidden; margin-top: 8px;
+  }
+  .progress-bar > div { height: 100%; background: linear-gradient(90deg, var(--cd-blue), var(--cd-gold)); }
+  footer { margin-top: 48px; color: var(--cd-muted); font-size: 0.8rem; text-align: center; }
+</style>
+</head>
+<body>
+  <div class="container">
+    <h1>PHANTOMFRAME</h1>
+    <p class="tagline">Director View · Cloud Dynasty · Beyond Boundaries, Beyond Time</p>
+
+    <div class="card">
+      <div class="meta">
+        <div><span>Sequence</span><strong>seq-7b1f97853a35</strong></div>
+        <div><span>Status</span><strong style="color:var(--cd-gold)">VERIFIED</strong></div>
+        <div><span>Progress</span><strong>100%</strong></div>
+        <div><span>Nodes Online</span><strong>8</strong></div>
+        <div><span>Elapsed</span><strong>0.204s</strong></div>
+        <div><span>Merkle Root</span><strong style="font-size:0.7rem;font-family:monospace">1568e01c8070b4709fbcabd5e922…</strong></div>
+      </div>
+      <div class="progress-bar"><div style="width:100%"></div></div>
+      <p style="margin-top:16px;color:var(--cd-muted)">Prompt: Cinematic aerial shot of a neon-lit vertical city at dusk, volumetric fog, ultra detailed</p>
+    </div>
+
+    <div class="card">
+      <h2 style="font-size:1.1rem;color:var(--cd-platinum);margin-bottom:16px;font-weight:500">Live Frame Map</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>#</th><th>Status</th><th>Device</th><th>Region</th><th>Latency</th><th>Content Hash</th><th>Preview</th>
+          </tr>
+        </thead>
+        <tbody>
+          
+        <tr>
+          <td>0</td>
+          <td style="color:#C8A96B">completed</td>
+          <td>Pixel 8 Pro</td>
+          <td>us-west</td>
+          <td>0.0512</td>
+          <td style="font-family:monospace;font-size:11px">9fe77d4798a331bcd38a</td>
+          <td><img src="../demo/frames/frame_0000.png" width="120" style="border-radius:8px;border:1px solid #252F3D"/></td>
+        </tr>
+        <tr>
+          <td>1</td>
+          <td style="color:#C8A96B">completed</td>
+          <td>Galaxy S24 Ultra</td>
+          <td>eu-central</td>
+          <td>0.0504</td>
+          <td style="font-family:monospace;font-size:11px">9cd157c48ecf1be6ab96</td>
+          <td><img src="../demo/frames/frame_0001.png" width="120" style="border-radius:8px;border:1px solid #252F3D"/></td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td style="color:#C8A96B">completed</td>
+          <td>iPhone 15 Pro</td>
+          <td>us-east</td>
+          <td>0.0507</td>
+          <td style="font-family:monospace;font-size:11px">6d8ef2da7c24b5cc2eb1</td>
+          <td><img src="../demo/frames/frame_0002.png" width="120" style="border-radius:8px;border:1px solid #252F3D"/></td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td style="color:#C8A96B">completed</td>
+          <td>OnePlus 12</td>
+          <td>asia-south</td>
+          <td>0.0507</td>
+          <td style="font-family:monospace;font-size:11px">62bc451c4f8c5193d128</td>
+          <td><img src="../demo/frames/frame_0003.png" width="120" style="border-radius:8px;border:1px solid #252F3D"/></td>
+        </tr>
+        <tr>
+          <td>4</td>
+          <td style="color:#C8A96B">completed</td>
+          <td>Xiaomi 14</td>
+          <td>asia-east</td>
+          <td>0.0506</td>
+          <td style="font-family:monospace;font-size:11px">58645193a457867fbcb6</td>
+          <td><img src="../demo/frames/frame_0004.png" width="120" style="border-radius:8px;border:1px solid #252F3D"/></td>
+        </tr>
+        <tr>
+          <td>5</td>
+          <td style="color:#C8A96B">completed</td>
+          <td>Nothing Phone 2</td>
+          <td>eu-west</td>
+          <td>0.0507</td>
+          <td style="font-family:monospace;font-size:11px">ca5f8a7e2388806645f6</td>
+          <td><img src="../demo/frames/frame_0005.png" width="120" style="border-radius:8px;border:1px solid #252F3D"/></td>
+        </tr>
+        <tr>
+          <td>6</td>
+          <td style="color:#C8A96B">completed</td>
+          <td>Pixel 7a</td>
+          <td>us-central</td>
+          <td>0.0504</td>
+          <td style="font-family:monospace;font-size:11px">b3c4753f6bbd7cc7b71c</td>
+          <td><img src="../demo/frames/frame_0006.png" width="120" style="border-radius:8px;border:1px solid #252F3D"/></td>
+        </tr>
+        <tr>
+          <td>7</td>
+          <td style="color:#C8A96B">completed</td>
+          <td>Galaxy A54</td>
+          <td>latam</td>
+          <td>0.0506</td>
+          <td style="font-family:monospace;font-size:11px">c5a8bc9eedf157e0bef5</td>
+          <td><img src="../demo/frames/frame_0007.png" width="120" style="border-radius:8px;border:1px solid #252F3D"/></td>
+        </tr>
+        <tr>
+          <td>8</td>
+          <td style="color:#C8A96B">completed</td>
+          <td>Pixel 8 Pro</td>
+          <td>us-west</td>
+          <td>0.0502</td>
+          <td style="font-family:monospace;font-size:11px">2995194412915585db00</td>
+          <td><img src="../demo/frames/frame_0008.png" width="120" style="border-radius:8px;border:1px solid #252F3D"/></td>
+        </tr>
+        <tr>
+          <td>9</td>
+          <td style="color:#C8A96B">completed</td>
+          <td>Galaxy A54</td>
+          <td>latam</td>
+          <td>0.0504</td>
+          <td style="font-family:monospace;font-size:11px">204563c25de8c77b7c6d</td>
+          <td><img src="../demo/frames/frame_0009.png" width="120" style="border-radius:8px;border:1px solid #252F3D"/></td>
+        </tr>
+        <tr>
+          <td>10</td>
+          <td style="color:#C8A96B">completed</td>
+          <td>iPhone 15 Pro</td>
+          <td>us-east</td>
+          <td>0.0504</td>
+          <td style="font-family:monospace;font-size:11px">7ef7d292b6575edf8fa6</td>
+          <td><img src="../demo/frames/frame_0010.png" width="120" style="border-radius:8px;border:1px solid #252F3D"/></td>
+        </tr>
+        <tr>
+          <td>11</td>
+          <td style="color:#C8A96B">completed</td>
+          <td>OnePlus 12</td>
+          <td>asia-south</td>
+          <td>0.0504</td>
+          <td style="font-family:monospace;font-size:11px">e7b5b3adfb823e41c97a</td>
+          <td><img src="../demo/frames/frame_0011.png" width="120" style="border-radius:8px;border:1px solid #252F3D"/></td>
+        </tr>
+        <tr>
+          <td>12</td>
+          <td style="color:#C8A96B">completed</td>
+          <td>Galaxy S24 Ultra</td>
+          <td>eu-central</td>
+          <td>0.0505</td>
+          <td style="font-family:monospace;font-size:11px">30c5bb62d8020021aec0</td>
+          <td><img src="../demo/frames/frame_0012.png" width="120" style="border-radius:8px;border:1px solid #252F3D"/></td>
+        </tr>
+        <tr>
+          <td>13</td>
+          <td style="color:#C8A96B">completed</td>
+          <td>iPhone 15 Pro</td>
+          <td>us-east</td>
+          <td>0.0506</td>
+          <td style="font-family:monospace;font-size:11px">838e2324b58180da4b13</td>
+          <td><img src="../demo/frames/frame_0013.png" width="120" style="border-radius:8px;border:1px solid #252F3D"/></td>
+        </tr>
+        <tr>
+          <td>14</td>
+          <td style="color:#C8A96B">completed</td>
+          <td>Pixel 7a</td>
+          <td>us-central</td>
+          <td>0.0506</td>
+          <td style="font-family:monospace;font-size:11px">23cbe236299b701b8fe4</td>
+          <td><img src="../demo/frames/frame_0014.png" width="120" style="border-radius:8px;border:1px solid #252F3D"/></td>
+        </tr>
+        <tr>
+          <td>15</td>
+          <td style="color:#C8A96B">completed</td>
+          <td>Pixel 8 Pro</td>
+          <td>us-west</td>
+          <td>0.0506</td>
+          <td style="font-family:monospace;font-size:11px">b65aca4ae2b210637fa2</td>
+          <td><img src="../demo/frames/frame_0015.png" width="120" style="border-radius:8px;border:1px solid #252F3D"/></td>
+        </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <footer>
+      PHANTOMFRAME COLLECTIVE · CLOUD DYNASTY<br/>
+      Built on Vision · United by Purpose · Defined by Infinity<br/>
+      Open Source · Zero Cloud Bill · Full Privacy · Cryptographic Proof
+    </footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,53 @@
+/* Cloud Dynasty — Permanent Design Tokens
+   Applied to PhantomFrame Collective
+   Eternal Luxury × Celestial Futurism × Architectural Minimalism × Digital Sovereignty
+*/
+
+:root {
+  /* Core */
+  --cd-black: #030509;
+  --cd-midnight: #080F1D;
+  --cd-surface: #101827;
+
+  /* Typography */
+  --cd-ivory: #F4F3EF;
+  --cd-muted: #929CAB;
+  --cd-silver: #D9E0E8;
+
+  /* Accents */
+  --cd-platinum: #AAB7C8;
+  --cd-gold: #C8A96B;
+  --cd-blue: #315D91;
+  --cd-violet: #6550A0;
+
+  /* Borders */
+  --cd-border: #252F3D;
+
+  /* Fonts (load externally in production) */
+  --cd-heading: "Cormorant Garamond", "Times New Roman", serif;
+  --cd-display: "Instrument Serif", Georgia, serif;
+  --cd-body: "Manrope", system-ui, sans-serif;
+  --cd-label: "IBM Plex Mono", "SF Mono", monospace;
+
+  /* Layout */
+  --cd-radius: 14px;
+  --cd-section-space: 120px;
+  --cd-container: 1440px;
+
+  /* Effects */
+  --cd-transition: 400ms ease;
+  --cd-shadow: 0 20px 60px #00000055;
+}
+
+/* Signature lines for PhantomFrame */
+.pf-manifesto {
+  color: var(--cd-gold);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+}
+
+.pf-tagline {
+  color: var(--cd-muted);
+  font-style: italic;
+}

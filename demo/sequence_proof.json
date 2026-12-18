@@ -1,0 +1,170 @@
+{
+  "sequence_id": "seq-7b1f97853a35",
+  "total_frames": 16,
+  "merkle_root": "1568e01c8070b4709fbcabd5e922a9ac8647bbc736f0ec8b9cef67e41f681c1c",
+  "frame_proofs": [
+    {
+      "frame_index": 0,
+      "content_hash": "9fe77d4798a331bcd38a471aea62465b4f274de89f6b1fa1bf3b9ec2c6f98e5c",
+      "node_id": "node-6921461d85",
+      "device_fingerprint": "fp-50ede1f5cb0d47d5",
+      "capability_claim": "npu:tensor-g3|gpu:mali-g715",
+      "timestamp": 1797623278.082413,
+      "nonce": "f1a85689c01c40d5a84b42185c098cfa",
+      "proof_signature": "987e572a66be1147ae36be8218fb4207ce9ada210828a31e915c7b4a7838f271"
+    },
+    {
+      "frame_index": 1,
+      "content_hash": "9cd157c48ecf1be6ab964f471ae4b59a220441acf19ae5b39275856b0f561fcf",
+      "node_id": "node-7f5a0f3061",
+      "device_fingerprint": "fp-f8ce9b6f3b754f45",
+      "capability_claim": "npu:hexagon|gpu:adreno-750",
+      "timestamp": 1797623278.0817153,
+      "nonce": "e96441a5e4e44067880ee30a875b69cf",
+      "proof_signature": "b7ecd0aa14c1c540dbd180c7819708b71a18194b5ea3d4ba52ba8b381459be66"
+    },
+    {
+      "frame_index": 2,
+      "content_hash": "6d8ef2da7c24b5cc2eb18dabf3e8d26789a76ee3be9beb74ec058609bc8758f0",
+      "node_id": "node-ba4becfd41",
+      "device_fingerprint": "fp-1a80fb29190b44ef",
+      "capability_claim": "npu:ane|gpu:a17",
+      "timestamp": 1797623278.0818346,
+      "nonce": "2bf868115e454a3794380ab9bc656e5a",
+      "proof_signature": "dbe36f6b49c380a5b70ad343c72dce4d90d09fa7deaae52a22e51534a9f46935"
+    },
+    {
+      "frame_index": 3,
+      "content_hash": "62bc451c4f8c5193d12807ff11d857ba953651e8205bbf5162455bab1a43e401",
+      "node_id": "node-74a0521324",
+      "device_fingerprint": "fp-16b266ced9e947e0",
+      "capability_claim": "npu:hexagon|gpu:adreno-750",
+      "timestamp": 1797623278.0822098,
+      "nonce": "f9032f6a253c428f9d72a4df41787dd2",
+      "proof_signature": "5ea59e4613664e2c2ee261e93590248fd726e7d3487f4f885dc97e8c959364ea"
+    },
+    {
+      "frame_index": 4,
+      "content_hash": "58645193a457867fbcb61c91febc729d675646b9d5afaad870355d8189b83bc3",
+      "node_id": "node-3de5e3d44d",
+      "device_fingerprint": "fp-41ec2c89edea408b",
+      "capability_claim": "npu:hexagon|gpu:adreno-750",
+      "timestamp": 1797623278.082348,
+      "nonce": "ef62ffaf1ca54367a50d93b5f0b29ea4",
+      "proof_signature": "3d9a372a67c9463781e1e2c9c07377f414a53b7428dc00f991cf572b5394d2dc"
+    },
+    {
+      "frame_index": 5,
+      "content_hash": "ca5f8a7e2388806645f64f8d17c6345aa934dc955183a530c75f0601bafb1bdf",
+      "node_id": "node-9ab1394ed4",
+      "device_fingerprint": "fp-2abfc69fcf5f466d",
+      "capability_claim": "npu:hexagon|gpu:adreno-740",
+      "timestamp": 1797623278.0825331,
+      "nonce": "ef6a7c14900d4ca2a04f50042cca6fa2",
+      "proof_signature": "271795a48801d6762e182b5715c4ce972c322bf0fc648f7b47a09d726ec15876"
+    },
+    {
+      "frame_index": 6,
+      "content_hash": "b3c4753f6bbd7cc7b71c04efbf271b32c1649a8d1b06f5f13bead90da79017ac",
+      "node_id": "node-a3a59ab11c",
+      "device_fingerprint": "fp-f7cd94d3ba2e4179",
+      "capability_claim": "npu:tensor-g2|gpu:mali-g68",
+      "timestamp": 1797623278.132216,
+      "nonce": "3d1b7057d4824dbfb492c10c921c30f1",
+      "proof_signature": "4a79d7ca87352b0e8b33df4df964ef3ad1c8e83e356026af643e30ccae084044"
+    },
+    {
+      "frame_index": 7,
+      "content_hash": "c5a8bc9eedf157e0bef55e42675dbd5a49c142079d860926d84192d38de26c9e",
+      "node_id": "node-dcff1eb3c1",
+      "device_fingerprint": "fp-b5c846e124c74b1b",
+      "capability_claim": "npu:exynos|gpu:mali-g68",
+      "timestamp": 1797623278.1326518,
+      "nonce": "c6c5223be5794285907d352dffd4af98",
+      "proof_signature": "ecabaf9fd5b6994bd7a6f795a7eaba3786e3dbcd747f6773e27701f3a2878b7e"
+    },
+    {
+      "frame_index": 8,
+      "content_hash": "2995194412915585db00413b7a3c9e97920a67140b715f805a2d6e5c3838a671",
+      "node_id": "node-6921461d85",
+      "device_fingerprint": "fp-50ede1f5cb0d47d5",
+      "capability_claim": "npu:tensor-g3|gpu:mali-g715",
+      "timestamp": 1797623278.132428,
+      "nonce": "a346744f939944fe8489f54a6f622269",
+      "proof_signature": "b0df3af51045a767e6751654c9bf65781127b2b10fe3c791df9f73f0e8a0ccee"
+    },
+    {
+      "frame_index": 9,
+      "content_hash": "204563c25de8c77b7c6dad358ba843e2321eff1a8706a3279ebf669ad0618569",
+      "node_id": "node-dcff1eb3c1",
+      "device_fingerprint": "fp-b5c846e124c74b1b",
+      "capability_claim": "npu:exynos|gpu:mali-g68",
+      "timestamp": 1797623278.1831021,
+      "nonce": "f61a5bb5a8104a72ab541f021e8963e2",
+      "proof_signature": "ca5affa10c4ae7fe1b266ac24e52032a00370b632af56c72aef93147ddae39ad"
+    },
+    {
+      "frame_index": 10,
+      "content_hash": "7ef7d292b6575edf8fa69ba2b4f215b58d04c832106903d4d46639930afcb4ec",
+      "node_id": "node-ba4becfd41",
+      "device_fingerprint": "fp-1a80fb29190b44ef",
+      "capability_claim": "npu:ane|gpu:a17",
+      "timestamp": 1797623278.1328204,
+      "nonce": "25387903c8214ce0a5939e3cbe6d1150",
+      "proof_signature": "f320ac1f3da7417ae27744726dd26c446b3d4474aaa16b9a017ea2a658282080"
+    },
+    {
+      "frame_index": 11,
+      "content_hash": "e7b5b3adfb823e41c97a0a8be243e37c939747a28e5c9296a533a7d23202ea99",
+      "node_id": "node-74a0521324",
+      "device_fingerprint": "fp-16b266ced9e947e0",
+      "capability_claim": "npu:hexagon|gpu:adreno-750",
+      "timestamp": 1797623278.132973,
+      "nonce": "6fca6ec3dbd24d56869742dc9602c5e3",
+      "proof_signature": "d1ac1a20aaf58d6a19b31f9804c27e26c99952bcce3d4c8b771ae86b0385aca0"
+    },
+    {
+      "frame_index": 12,
+      "content_hash": "30c5bb62d8020021aec01a1f1a3b34e1ed14d8fc13db79d5cfc5eaea0dff0701",
+      "node_id": "node-7f5a0f3061",
+      "device_fingerprint": "fp-f8ce9b6f3b754f45",
+      "capability_claim": "npu:hexagon|gpu:adreno-750",
+      "timestamp": 1797623278.2332933,
+      "nonce": "feb8bfc6fa504de1a66b34ed884f3279",
+      "proof_signature": "603f44f8f46f5db9f447214614ccb6287be08545c4e2d0c4617d6039db3b6e8d"
+    },
+    {
+      "frame_index": 13,
+      "content_hash": "838e2324b58180da4b13d29938c243bf9d4d4807e01f34feaff3fec4b81d656a",
+      "node_id": "node-ba4becfd41",
+      "device_fingerprint": "fp-1a80fb29190b44ef",
+      "capability_claim": "npu:ane|gpu:a17",
+      "timestamp": 1797623278.2334633,
+      "nonce": "4c0a4eeb7885482c8994698c8b29def2",
+      "proof_signature": "5adfa025b076ecc9d9a9884f0b5dbcde6efc909e7319b370186f5bb663fcc381"
+    },
+    {
+      "frame_index": 14,
+      "content_hash": "23cbe236299b701b8fe48d14a7da4e0b8d83ebcdccd832684297d1ffe802f01d",
+      "node_id": "node-a3a59ab11c",
+      "device_fingerprint": "fp-f7cd94d3ba2e4179",
+      "capability_claim": "npu:tensor-g2|gpu:mali-g68",
+      "timestamp": 1797623278.1833177,
+      "nonce": "a8b5988911304697862ae921948e68a2",
+      "proof_signature": "9064f33684ff013c35f7c2247611d92345cbb022227a25de2973fdb0b4423f47"
+    },
+    {
+      "frame_index": 15,
+      "content_hash": "b65aca4ae2b210637fa272952c7795cf790a4d7fc48705e6aef5c48d49f07e75",
+      "node_id": "node-6921461d85",
+      "device_fingerprint": "fp-50ede1f5cb0d47d5",
+      "capability_claim": "npu:tensor-g3|gpu:mali-g715",
+      "timestamp": 1797623278.183448,
+      "nonce": "c06961d7d30e45a58efd79845f2cff61",
+      "proof_signature": "697d4d2291e070adb1241205e76c5e527e0269d97f6e2dd88fa6b2f73249807a"
+    }
+  ],
+  "assembled_hash": "12d994d5e6ea61cfcd1e1198c01256a99305562f57b383d2b736fcbeb7084e29",
+  "created_at": 1797623278.2342708,
+  "version": "1.0.0"
+}
